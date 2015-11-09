@@ -57,8 +57,24 @@ bzw.
 
 ## Cherry-picken
 
-    git cherry-pick 1111111 # ältester commit
-    git cherry-pick 2222222 # neuerer commit
+    git cherry-pick -n -x 1111111 # ältester commit zuerst
 
+- `-n` : Commit nicht sofort ausführen
+- `-x` : Commit-Hash, welcher cherry-picked wurde, in der Commit-Nachricht notieren
 
+Falls eine Fehlermeldung im Stil von `error: could not apply 1111111...` auftritt, konnte der cherry-pick nicht fehlerfrei durchgeführt werden, da eine oder mehrere Dateien bereits im linked-swissbib/vufind Repo geändert wurden. In diesem Fall müssen Merge-Konflikte (gemäss separater Anleitung) aufgelöst werden.
+
+Mit dem Befehl
+
+    git status
+
+werden unter `both modified:` die betroffenen Dateien aufgelistet.
+
+## Änderungen commit
+
+    git commit
+
+## Änderungen pushen
+
+    git push
     
