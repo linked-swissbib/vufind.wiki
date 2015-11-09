@@ -2,6 +2,11 @@
 
 Diese Seite beschreibt, wie wir Änderungen vom PK-Repo in dieses Repo übernehmen können. Allgemein gesprochen möchten wir ein cherry-pick auf ein remote repository durchführen. Annahme ist, dass wir auf der virtuellen Maschine arbeiten, welche wir auch den Studenten zur Verfügung gestellt haben.
 
+Die Anleitung ist unterteilt in zwei Schritte:
+
+1. Einmalige Einrichtung: Diese müssen nur einmal pro VM durchgeführt werden.
+2. Sich wiederholende Schritte: Diese müssen für jede Änderung, welche übernommen werden soll, wiederholt werden.
+
 # Einmalige Einrichtung
 
 ## remote hinzufügen
@@ -70,11 +75,30 @@ Mit dem Befehl
 
 werden unter `both modified:` die betroffenen Dateien aufgelistet.
 
-## Änderungen commit
+Alternativ kann der cherry-pick abgebrochen werden mit:
+
+    git cherry-pick --abort
+
+Dateien, welche durch den cherry-pick Versuch geändert wurden, können mit
+
+    git reset HEAD dateiname
+
+zurückgesetzt werden. Welche Dateien betroffen sind, zeigt der folgende Befehl:
+
+git status
+
+## Änderungen committen
 
     git commit
 
 ## Änderungen pushen
 
     git push
-    
+
+## Cherry-Picken weiterer Commits
+
+Sofern mehr als ein Commit cherry-picked werden soll, nochmals zum Befehl `git cherry-pick` zurückkehren und die Schritte wiederholen.
+
+## Wechsel zum vfsb/linked Branch
+
+    git checkout
