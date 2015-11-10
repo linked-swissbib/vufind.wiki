@@ -93,7 +93,7 @@ git status
 
 ## Änderungen pushen
 
-    git push
+    git push lsb HEAD:vfsb/linked
 
 ## Cherry-Picken weiterer Commits
 
