@@ -113,7 +113,7 @@ Mit dem Befehl
 
     git status
 
-werden unter `both modified:` die vom  betroffenen Dateien aufgelistet.
+werden unter `both modified:` die vom Merge-Konflikt betroffenen Dateien aufgelistet.
 
 ## Konflikt beheben (Variante 1)
 
