@@ -129,6 +129,16 @@ Variante 2
 
 Alle Zeilen, welche `<`, `>` oder `=` enthalten, müssen gelöscht werden. Ebenfalls gelöscht werden muss diejenige Variante, welche nicht erwünscht ist. Zurück bleibt also nur diejenige Variante welche erwünscht ist. Anders gesagt: Die Text-Datei muss so abgeändert werden, damit sie so aussieht, wie sie neu abgelegt werden soll. Im Extremfall kann das auch heissen, dass Text von Variante 1 und Variante 2 kombiniert werden muss.
 
+## Konflikt beheben (Variante 2)
+
+Normalerweise können wir davon ausgehen, dass wir die gecherry-pickte Variante der aktuell vorliegenden Variante vorziehen möchten. Dies machen wir mit dem Befehl:
+
+    git checkout --theirs meinedatei
+
+Dadurch wird die cherry-pick Variante der entsprechenden Datei ins working directory kopiert. Das Ergebnis ist dasselbe, wie wenn wir die Variante 1 der Konfliktbehebung durchführen (und dabei jeweils die cherry-pick Variante wählen). Der Vorteil von Variante 2 der Konfliktbehebung ist jedoch, dass keine "Handarbeit" an der Datei vorkommt. So sollten anschliessende cherry-picks sauber auf dieser Datei aufbauen können.
+
+## Konflikt-Behebung kennzeichnen
+
 Um zu kennzeichnen, dass der Konflikt behoben ist, wird die betroffene Datei mittels
 
     git add meinedate
