@@ -101,7 +101,7 @@ Sofern mehr als ein Commit cherry-picked werden soll, nochmals zum Befehl `git c
 
 ## Wechsel zum vfsb/linked Branch
 
-    git checkout
+    git checkout vfsb/linked
 
 # Merge-Konflikte auflösen
 
