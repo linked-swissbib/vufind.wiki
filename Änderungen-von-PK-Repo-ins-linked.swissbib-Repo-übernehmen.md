@@ -71,7 +71,7 @@ Sollen mehrere Commits übernommen werden, alle notieren und im weiteren Verlauf
 - `-n` : Commit nicht sofort ausführen
 - `-x` : Commit-Hash, welcher cherry-picked wurde, in der Commit-Nachricht notieren
 
-Falls eine Fehlermeldung im Stil von `error: could not apply 1111111...` auftritt, konnte der cherry-pick nicht fehlerfrei durchgeführt werden, da eine oder mehrere Dateien bereits im linked-swissbib/vufind Repo geändert wurden. In diesem Fall müssen Merge-Konflikte aufgelöst werden, siehe dazu separaten Abschnitt in diesem Dokument.
+Falls eine Fehlermeldung im Stil von `error: could not apply 1111111...` auftritt, konnte der cherry-pick nicht fehlerfrei durchgeführt werden, da eine oder mehrere Dateien bereits im linked-swissbib/vufind Repo geändert wurden. In diesem Fall müssen Merge-Konflikte aufgelöst werden, siehe dazu separaten Abschnitt in diesem Dokument. Im Fall, dass alles gut läuft, weiterlesen im Abschnitt "Änderungen committen".
 
 ### Cherry-pick abbrechen
 
