@@ -101,6 +101,7 @@ Diese Fehlermeldung tritt auf, wenn versucht wurde, ein Merge-Commit zu cherry-p
 
 ~~Entsprechend lautet dann der durchzuführende Befehl: `git cherry-pick -m Z -n -x 1111111 # Z = parent-Nummer`~~
 
+Das durchgestrichene Vorgehen ist problematisch und das entsprechende Verhalten von git nicht-intuitiv. Siehe http://stackoverflow.com/a/9229393 (inkl. den niedrig-bewerteten Kommentaren).
 
 ## Änderungen committen
 
