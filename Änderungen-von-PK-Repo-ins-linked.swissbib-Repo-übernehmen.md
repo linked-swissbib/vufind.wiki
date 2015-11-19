@@ -73,15 +73,9 @@ Sollen mehrere Commits übernommen werden, alle notieren und im weiteren Verlauf
 
 Falls eine Fehlermeldung im Stil von `error: could not apply 1111111...` auftritt, konnte der cherry-pick nicht fehlerfrei durchgeführt werden, da eine oder mehrere Dateien bereits im linked-swissbib/vufind Repo geändert wurden. In diesem Fall müssen Merge-Konflikte aufgelöst werden, siehe dazu separaten Abschnitt in diesem Dokument.
 
-Mit dem Befehl
-
-    git status
-
-werden unter `both modified:` die betroffenen Dateien aufgelistet.
-
 ### Cherry-pick abbrechen
 
-Alternativ kann der cherry-pick abgebrochen werden mit:
+Möchte man nicht fortfahren, kann alternativ der cherry-pick abgebrochen werden mit:
 
     git cherry-pick --abort
 
@@ -89,9 +83,9 @@ Dateien, welche durch den cherry-pick Versuch geändert wurden, können mit
 
     git reset HEAD dateiname
 
-zurückgesetzt werden. Welche Dateien betroffen sind, zeigt der folgende Befehl:
+zurückgesetzt werden. Welche Dateien betroffen sind, zeigt der Befehl:
 
-git status
+    git status
 
 ### Fehlermeldung `Commit 111111 ist ein Merge, aber die Option -m wurde nicht angegeben.`
 
