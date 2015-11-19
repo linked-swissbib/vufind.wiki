@@ -95,13 +95,12 @@ git status
 
 ### Fehlermeldung `Commit 111111 ist ein Merge, aber die Option -m wurde nicht angegeben.`
 
-Diese Fehlermeldung tritt auf, wenn versucht wurde, ein Merge-Commit zu cherry-picken. Ein Merge-Commit ein einer, welcher mehrere Vorgänger hat. Bei einem solchen Commit weiss git beim cherry-picken nicht, zu welchem Vorgänger-Stand (-Hash) er einen Patch/Diff erstellen soll, da der Commit ja mehrere Vorgänger hat. Wir müssen uns für einen Vorgänger entscheiden, mittels welchem der Patch erstellt werden soll. Dafür dient die Option `-m`. Hier kann aber nicht direkt ein Commit angegeben werden, sondern es muss eine sogenannte Parent-Nummer angegeben werden. (Bei einem Merge sind die zusammengeführten Commits die Parents und diese sind durchnummeriert.)
+Diese Fehlermeldung tritt auf, wenn versucht wurde, ein Merge-Commit zu cherry-picken. Ein Merge-Commit ein einer, welcher mehrere Vorgänger hat. Bei einem solchen Commit weiss git beim cherry-picken nicht, zu welchem Vorgänger-Stand (-Hash) er einen Patch/Diff erstellen soll, da der Commit ja mehrere Vorgänger hat. Merge-Commits sollten aber sowieso nicht cherry-picked werden (siehe oben). ~~Wir müssen uns für einen Vorgänger entscheiden, mittels welchem der Patch erstellt werden soll. Dafür dient die Option `-m`. Hier kann aber nicht direkt ein Commit angegeben werden, sondern es muss eine sogenannte Parent-Nummer angegeben werden. (Bei einem Merge sind die zusammengeführten Commits die Parents und diese sind durchnummeriert.)~~
 
-Mittels `git log` können wir einsehen, welche Parents der Commit hat, welchen wir cherry-picken wollen. (Sichtbar bei der Zeile, welche mit `Merge: ` beginnt. Der erste vorkommende Commit hat die Nummer 1, die weiteren sind einfach hochgezählt. Wenn wir vorher schon einen Commit gecherry-pickt haben, der jetzt in dieser Liste der Parents vorkommt, so wählen wir diesen commit (bzw. dessen parent-Nummer).
+~~Mittels `git log` können wir einsehen, welche Parents der Commit hat, welchen wir cherry-picken wollen. (Sichtbar bei der Zeile, welche mit `Merge: ` beginnt. Der erste vorkommende Commit hat die Nummer 1, die weiteren sind einfach hochgezählt. Wenn wir vorher schon einen Commit gecherry-pickt haben, der jetzt in dieser Liste der Parents vorkommt, so wählen wir diesen commit (bzw. dessen parent-Nummer).~~
 
-Entsprechend lautet dann der durchzuführende Befehl:
+~~Entsprechend lautet dann der durchzuführende Befehl: `git cherry-pick -m Z -n -x 1111111 # Z = parent-Nummer`~~
 
-    git cherry-pick -m Z -n -x 1111111 # Z = parent-Nummer
 
 ## Änderungen committen
 
