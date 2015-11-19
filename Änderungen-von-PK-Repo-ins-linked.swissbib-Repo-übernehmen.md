@@ -36,7 +36,7 @@ Ins richtige Verzeichnis wechseln:
 
     cd /usr/local/vufind/httpd
 
-## Branch der Studenten auswählen:
+## Branch der Studenten auswählen
 
     git checkout vfsb/linked
 
