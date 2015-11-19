@@ -79,6 +79,8 @@ Mit dem Befehl
 
 werden unter `both modified:` die betroffenen Dateien aufgelistet.
 
+### Cherry-pick abbrechen
+
 Alternativ kann der cherry-pick abgebrochen werden mit:
 
     git cherry-pick --abort
