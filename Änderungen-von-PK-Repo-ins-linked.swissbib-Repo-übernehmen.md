@@ -157,7 +157,7 @@ Dadurch wird die cherry-pick Variante der entsprechenden Datei ins working direc
 
 Um zu kennzeichnen, dass der Konflikt behoben ist, wird die betroffene Datei mittels
 
-    git add meinedate
+    git add meinedatei
 
 zur Staging Area hinzugefügt.
 
