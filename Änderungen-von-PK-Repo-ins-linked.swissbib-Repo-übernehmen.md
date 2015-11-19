@@ -26,6 +26,10 @@ Auf der virtuellen Maschine wird ein neues sog. remote mit dem Namen `lsb` (zus√
 
 # Sich wiederholende Schritte
 
+## VirtualBox Snapshot
+
+An dieser Stelle kann ein VirtualBox Snapshot nicht schaden.
+
 ## Verzeichnis wechseln
 
 Ins richtige Verzeichnis wechseln:
