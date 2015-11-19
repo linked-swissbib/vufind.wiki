@@ -44,7 +44,7 @@ Ins richtige Verzeichnis wechseln:
 
     git pull
 
-## Commit-Hash bestimmen
+## Commit-Hash(es) bestimmen
 
 Commit-Hash bestimmen, welcher übernommen werden soll: Über https://github.com/htw-pk15/vufind/commits/vfsb/linked oder mit
 
@@ -54,7 +54,7 @@ bzw.
 
     git show
 
-(Sollen mehrere Commits übernommen werden, alle notieren und im weiteren Verlauf mit dem ältesten Commit beginnen.)
+Sollen mehrere Commits übernommen werden, alle notieren und im weiteren Verlauf mit dem ältesten Commit beginnen. Dabei ist zu beachten, dass Merge-Commits nicht notiert werden sollen. (Merge commits entstehen u.a. dann, wenn man in ein Repo pushen möchte, jemand einem aber zuvorgekommen ist und man deshalb `git pull` ausführt.)
 
 ## Zum Branch `upstream` wechseln
 
