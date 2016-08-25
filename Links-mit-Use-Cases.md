@@ -14,6 +14,9 @@
 
 ### Bibliographic Resources
 
+- http://localhost/sbrd/AJAX/JSON?q=goet&method=getACSuggestions&searcher=Solr&type=Title
+- http://193.5.58.96/sbrd/AJAX/JSON?q=goet&method=getACSuggestions&searcher=Solr&type=Title
+
 ## Refinement
 
 ### Infos über einen Autor und seine Werke = getAuthor (deprecated)
