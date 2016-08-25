@@ -10,7 +10,12 @@
 
 # Ajax
 
-## Infos über Autor und seine Werke
+## Infos über einen Autor und seine Werke = getAuthor (deprecated)
 
 - http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthor&searcher=Elasticsearch
 - http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthor&searcher=Elasticsearch
+
+## Infos über mehrere Autoren und ihre Werke = getAuthorMulti
+
+- http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
+- http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
