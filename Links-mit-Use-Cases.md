@@ -15,6 +15,11 @@
 - http://localhost/sbrd/AJAX/JSON?q=goet&method=getACSuggestions&searcher=Solr&type=Title
 - http://193.5.58.96/sbrd/AJAX/JSON?q=goet&method=getACSuggestions&searcher=Solr&type=Title
 
+## Person / Thema
+
+- http://localhost/sbrd/AJAX/JSON?q=theme&method=getACSuggestions&searcher=Elasticsearch
+- http://193.5.58.96/sbrd/AJAX/JSON?q=theme&method=getACSuggestions&searcher=Elasticsearch
+
 # Ajax für Refinement
 
 ## Infos über einen Autor und seine Werke = getAuthor (deprecated)
