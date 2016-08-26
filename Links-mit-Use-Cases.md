@@ -8,23 +8,21 @@
 - http://localhost/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 - http://193.5.58.96/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 
-# Ajax
+# Ajax für Autocomplete
 
-## Autocomplete
-
-### Bibliographic Resources
+## Bibliographic Resources
 
 - http://localhost/sbrd/AJAX/JSON?q=goet&method=getACSuggestions&searcher=Solr&type=Title
 - http://193.5.58.96/sbrd/AJAX/JSON?q=goet&method=getACSuggestions&searcher=Solr&type=Title
 
-## Refinement
+# Ajax für Refinement
 
-### Infos über einen Autor und seine Werke = getAuthor (deprecated)
+## Infos über einen Autor und seine Werke = getAuthor (deprecated)
 
 - http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthor&searcher=Elasticsearch
 - http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthor&searcher=Elasticsearch
 
-### Infos über mehrere Autoren und ihre Werke = getAuthorMulti
+## Infos über mehrere Autoren und ihre Werke = getAuthorMulti
 
 - http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
 - http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
