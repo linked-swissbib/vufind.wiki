@@ -32,7 +32,7 @@
 - http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
 - http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
 
-## Infos über mehrere Themen
+## Infos über mehrere Themen = getSubjectMulti
 
 - http://localhost/sbrd/Ajax/Json?lookfor=http://d-nb.info/gnd/807888-9,http://d-nb.info/gnd/807892-0&method=getSubjectMulti&searcher=Elasticsearch
 - http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://d-nb.info/gnd/807888-9,http://d-nb.info/gnd/807892-0&method=getSubjectMulti&searcher=Elasticsearch
