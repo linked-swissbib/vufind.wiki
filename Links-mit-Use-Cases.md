@@ -4,8 +4,8 @@
 - http://193.5.58.96/sbrd
 
 # Autorenseite/Personenseite  = AuthorDetails
-**inkl. Knowledge Card = knowledgeCardAutor <br>
-inkl. Zusatzmodule (unter Trefferliste) = similarAutors**
+**inkl. Knowledge Card = knowledgeCardAuthor <br>
+inkl. Zusatzmodule (unter Trefferliste) = similarAuthors**
 
 - http://localhost/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 - http://193.5.58.96/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
