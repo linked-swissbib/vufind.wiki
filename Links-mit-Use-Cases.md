@@ -3,14 +3,20 @@
 - http://localhost/sbrd
 - http://193.5.58.96/sbrd
 
-# Autorenseite = AuthorDetails
+# Autorenseite/Personenseite  = AuthorDetails
+## inkl. Knowledge Card = knowledgeCardAutor und inkl. Zusatzmodule = similarAutors
 
 - http://localhost/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 - http://193.5.58.96/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 
-# Personenseite = SubjectDetails (TODO)
+# Themenseite = SubjectDetails (TODO)
 
-**TODO**
+- http://localhost/sbrd/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4134955-6&type=SubjectForId
+- http://193.5.58.96/sbrd/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4134955-6&type=SubjectForId 
+
+# Trefferseite (TODO)
+
+- Tabbed Search Box analog http://baselbern.swissbib.ch/
 
 # Ajax für Autocomplete
 
