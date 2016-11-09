@@ -4,20 +4,23 @@
 - http://193.5.58.96/sbrd
 
 # Autorenseite/Personenseite  = AuthorDetails
-**inkl. Knowledge Card = knowledgeCardAuthor <br>
+**inkl. Knowledge Card = knowledgeCard <br>
 inkl. Zusatzmodule (unter Trefferliste) = similarAuthors**
 
 - http://localhost/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 - http://193.5.58.96/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff&type=AuthorForId
 
-# Themenseite = SubjectDetails (TODO)
+# Themenseite = SubjectDetails 
+**inkl. Knowledge Card = knowledgeCard <br>
+inkl. Zusatzmodule (unter Trefferliste) = authors with similar subjects**
 
-- http://localhost/sbrd/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4134955-6&type=SubjectForId
-- http://193.5.58.96/sbrd/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4134955-6&type=SubjectForId 
+- http://localhost/sbrd/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4134955-6&type=SubjectById
+- http://193.5.58.96/sbrd/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4134955-6&type=SubjectById 
 
-# Trefferseite (TODO)
+# Trefferseite (in progress)
 
 - Tabbed Search Box analog http://baselbern.swissbib.ch/
+- http://localhost/sbrd/Elasticsearch/Results?lookfor=lily+braun&limit=20&sort=relevance
 
 # Ajax für Autocomplete
 
