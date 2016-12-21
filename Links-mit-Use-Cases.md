@@ -43,8 +43,12 @@ inkl. Zusatzmodule (unter Trefferliste) = authors with similar subjects**
 
 ## Infos über mehrere Autoren und ihre Werke = getAuthorMulti
 
-- http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
-- http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch
+- http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/02c3db24-5293-35a7-bd6d-c8232ad227c6&method=getAuthorMulti&searcher=Elasticsearch
+- http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/02c3db24-5293-35a7-bd6d-c8232ad227c6&method=getAuthorMulti&searcher=Elasticsearch
+- ~~http://localhost/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch~~
+- ~~http://193.5.58.96/sbrd/Ajax/Json?lookfor=http://data.swissbib.ch/person/0bac9e1d-fb46-36db-80e5-a918ab485f6f&method=getAuthorMulti&searcher=Elasticsearch~~
+
+
 
 ## Infos über mehrere Themen = getSubjectMulti
 
