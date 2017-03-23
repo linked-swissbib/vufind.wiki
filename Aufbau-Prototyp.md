@@ -1,0 +1,195 @@
+Der jetzige Prototyp konzentriert sich auf die neuen Funktionen und beinhaltet gewisse erweiterte Funktionen (Merkliste, Sprachversionierung u.a.) nicht bzw. sind diese auf der Oberfläche ausgeblendet (hidden). Der Prototyp besteht momentan (Stand April 2017) aus folgenden **Seiten bzw. Elementen**: 
+
+# Benutzeroberfläche (GUI)
+## Startseite
+**Link/Beispiel**: http://linked.swissbib.ch/
+
+**Neuheitsgrad**: Von swissbib classic übernommen und ergänzt
+
+**Neue Elemente**: Infoboxen mit Beispielen zu „Bücher & Co.“, „AutorInnen“ und „Themen“ (Karussell) 
+
+**Idee**: Präsentation in die neu vorhandenen Funktionen (Detailseiten) und Inhalte (angereicherte Personen- und Themendaten)
+
+**Daten**: Die Beispiele in den Infoboxen sind zurzeit hard codiert
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/search/home.phtml (Tab „Bücher & Co.“)
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/home.phtml (Tab „AutorInnen“)
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/search/homeElements/swissbib_content_works.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/search/homeElements/swissbib_content_subjects.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/search/homeElements/swissbib_content_authors.phtml 
+
+## Suchschlitz mit Tabs 
+**Link/Beispiel**: http://linked.swissbib.ch/ (auf jeder Seite vorhanden)
+
+**Neuheitsgrad**: Tabs sowie Suchfunktion für AutorInnen als neues Element (Suchfunktion für Werke von swissbib classic übernommen)
+
+**Neue Elemente**: Tabs „Bücher & Co.“ sowie „AutorInnen“. Während der Suchschlitz/das Tab „Bücher & Co.“ dieselbe Trefferliste wie swissbib classic ausgibt, wird im Suchschlitz/Tab „AutorInnen“ eine neue Art von Trefferliste (nur AutorInnen als Listenelement) ausgegeben. Tab Themen noch nicht vorhanden.
+
+**Idee**: Verschiedene Trefferseiten zu den verschiedenen Datentypen (Werke, Personen, Themen)
+
+**Daten**: Trefferliste „Bücher &Co.“ stammt aus Solr (PHP); Trefferliste AutorInnen stammt aus Elasticsearch (PHP)
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/local/config/vufind/config.ini
+* /usr/local/vufind/httpd/local/config/vufind/searchspecsES.yaml
+
+## Autocomplete (erreichbar via Suchschlitz)
+**Link/Beispiel**: Link Beispiel: http://linked.swissbib.ch/ (auf jeder Seite vorhanden)
+
+**Neuheitsgrad**: Neues Element
+
+**Neue Elemente**: Gesamtes Autocomplete (in swissibib classic keine Autocomplete verwendet)
+
+**Idee**: Vorschläge sollen die Suche vereinfachen. Die Vorschläge sind nach Datentyp geclustert/getrennt (Bücher & Co., AutorInnen, Themen). Die vorgeschlagenen Elemente führen jeweils direkt zur jeweiligen Detailseite („Bücher & Co.“ zur Volltitelanzeige, „AutorInnen“ zur Detailseite AutorInnen, „Themen“ zur Detailseite „Themen“. Im Autocomplete kann auch nach Synonymen bzw. Namenvarianten von AutorInnen und Themen gesucht werden.
+
+**Daten**: Die AutorInnen sowie die Themen werden aus Elasticsearch via Javascript/AJAX geladen, die Angaben zu „Bücher & Co.“ stammen aus Solr; Multisearch kommt zum Einsatz; Twitter typeahead kommt zum Einsatz.
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/js/linkedswissbib/common.js
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/search/searchbox.phtml
+* /usr/local/vufind/httpd/local/config/vufind/searchspecsES.yaml
+
+
+## Detailseiten: Detailseite AutorInnen (Personenseite) & Detailseite Thema (Themenseite)
+### Detailseite AutorInnen (Personenseiten): 
+**Link/Beispiel**: http://linked.swissbib.ch/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/45e9b5af-bc45-36c2-9973-34e18efb6627&type=AuthorForId 
+
+**Erreichbar via**: Autocomplete, Trefferliste AutorInnen, Trefferliste Bücher & Co., Volltitelanzeige, Knowledge Card AutorInnen, Detailseite AutorInnen, Detailseite Themen
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/authordetails.phtml
+* /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/RecordDriver/ElasticSearchRDF.php
+
+Module (unterhalb der Trefferliste): 
+* usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/ad_moduleCarouselWorksOfAuthorsOfCommonWorks.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/ad_moduleGalleryAuthorsOfCommonWorks.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/ad_moduleGalleryAuthorsWithSameGenres.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/ad_moduleGalleryAuthorsWithSameMovement.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/ad_moduleListWorksWithSimilarSubjects.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/ad_moduleTagCloudSubjectsOfWorks.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/dp_carousel.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/js/detailspages.js
+Trefferliste (aus Elasticsearch):
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/resultsdetails.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/hitlistcontrol.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/hitlistcontainer.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/bookitemlist.phtml
+* /usr/local/vufind/httpd/local/config/vufind/searchspecsES.yaml
+* /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/Backend/Elasticsearch/ESQueryBuilder.php
+
+### Detailseite Thema (Themenseiten)
+**Link/Beispiel**: http://linked.swissbib.ch/Exploration/subjectDetails?lookfor=http://d-nb.info/gnd/4129489-0&type=SubjectById 
+
+**Erreichbar via**: Autocomplete, Knowledge Card AutorInnen, Detailseite AutorInnen, Detailseite Themen (via Knowledge Card AutorInnen)
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/sd_moduleListWorksWithNarrowerSubjects.phtml
+Module (unterhalb der Trefferliste): 
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/dp_carousel.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/subjectdetails.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/sd_moduleCarouselWorksWithSimilarSubjects.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/sd_moduleGalleryAuthorsOfWorksWithSubjects.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/sd_moduleListWorksWithBroaderSubjects.phtml
+
+**Neuheitsgrad**: Neues Element
+
+**Neue Elemente**: Gesamtes Detailseite
+
+**Idee**: Zusätzliche Angaben und weiterführende Information zu AutorInnen, u.a. aufgrund der angereicherten Daten sowie neuartige Verlinkungen zwischen Themen, AutorInnen sowie Werken.
+
+**Daten** und Aufbau (von oben nach unten): 
+* Kurzinformation zum Autor/Thema inkl. Bild aus Elasticsearch via PHP
+* Weiterführende Details und Links (in ausklappbarem Akkordeon) aus Elasticsearch via PHP
+* Trefferliste mit Werken, bei welchen der Autor als Verfasser/Beitragender bzw. das Thema als Schlagwort aufgeführt ist aus Elasticsearch via PHP; Multisearch kommt zu Einsatz
+* Diverse Module in Form von Listen, Thumbnail Galerien oder Tag Clouds aus Elasticsearch via Javascript/AJAX
+
+## Knowledge Cards: Knowledge Card AutorInnen & Knowledge Card Thema
+### Knowledge Card AutorInnen
+**Link/Beispiel**: erreichbar via Trefferliste Bücher & Co., Volltitelanzeige, Detailseite Themen, Detailseite AutorInnen(z.B. http://linked.swissbib.ch/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/45e9b5af-bc45-36c2-9973-34e18efb6627&type=AuthorForId#authorsWithSameGenres)
+
+### Knowledge Card Thema
+**Link/Beispiel**: erreichbar via Detailseite AutorInnen (z.B. http://linked.swissbib.ch/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/d633b16c-95b4-3fb3-a646-f7009c84f78b&type=AuthorForId#subjectsOfWorks)
+
+**Neuheitsgrad**: Neues Element
+
+**Neue Elemente**: Gesamte Knowledge Card
+
+**Idee**: liefert Kurzform der Detailseite, schnelle Zusatzangaben zu Autor oder Thema ohne die Seite wechseln zu müssen. Erscheint jeweils neben einem Link zur jeweiligen Detailseite.
+
+**Daten**: Aus Elasticsearch via Javascript/AJAX; Multisearch wird eingesetzt.
+
+**Bemerkung**: Erscheint auf Klick auf Icon, Mousover wurde verworfen, da der Katalog auf auch Touchgeräten bedienbar sein soll. In den Knowledge Cards selbst werden nur Links zu den Detailseiten angezeigt, keine Knowledge Cards (bzw. das Icon).
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/knowledgeCard.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/js/authordetails.js
+* /usr/local/vufind/httpd/themes/linkedswissbib/js/detailspages.js
+
+
+## Trefferseiten (via Suche erreichbar)
+### Trefferseite „Bücher & Co.“
+**Link/Beispiel**: http://linked.swissbib.ch/Search/Results?lookfor=hello&type=AllFields 
+
+**Neuheitsgrad**: Von swissbib classic übernommen und ergänzt
+
+**Neue Elemente**: Verfasser und Beitragende (keine Körperschaften) sind zusätzlich als verlinkter Text mit Knowledge Card dargestellt zusammen mit 
+
+**Idee**: Verlinkung zu Detailangaben (Verlinkung zu Detailseiten) sowie schnelle Zusatzinformation (Knowledge Card) zu AutorInnen
+
+**Daten**: Von Elasticsearch via Javascript/AJAX, Multisearch kommt zum Einsatz
+
+Bemerkung: Auf den Detailseiten ist eine Trefferliste vorhanden, welche aus Daten aus Elasticsearch (und nicht Solr) generiert wird.
+
+**Wichtigste Files**: 
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/RecordDriver/SolrDefault/result-list.phtml
+
+### Trefferseite AutorInnen
+**Link/Beispiel**: http://linked.swissbib.ch/Elasticsearch/Results?lookfor=robert+walser&limit=20&sort=relevance 
+
+**Neuheitsgrad**: Neues Element, basierend auf Trefferliste von swissbib classic
+
+**Neue Elemente**: Gesamte Trefferliste
+
+**Idee**: Es soll analog der Trefferliste für Medien auch eine Auflistung von AutorInnen bzw. deren Detailseiten geben. Via Knowledge Card soll auch eine Kurzinformation möglich sein. 
+
+**Daten**: Von Elasticsearch via PHP, Multisearch kommt zum Einsatz
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/RecordDriver/ElasticSearchRDF/result-list.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/results.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/hitlistcontrol.phtml
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/hitlistcontainer.phtml
+* /usr/local/vufind/httpd/local/config/vufind/searchspecsES.yaml
+* /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/Controller/ElasticsearchController.php
+
+### Trefferseite Themen
+Nicht vorhanden
+
+## Volltitelanzeige (Instanzseiten) 
+**Link/Beispiel**: http://linked.swissbib.ch/Record/32497695X 
+
+**Neuheitsgrad**: Von swissbib classic übernommen und ergänzt
+
+**Neue Elemente**: Verfasser und Beitragende (keine Körperschaften) sind zusätzlich als verlinkter Text mit Knowledge Card dargestellt zusammen mit 
+
+**Idee**: Verlinkung zu Detailangaben (Verlinkung zu Detailseiten) sowie schnelle Zusatzinformation (Knowledge Card) zu AutorInnen
+
+**Daten**: Von Elasticsearch via Javascript/AJAX, Multisearch kommt zum Einsatz
+
+**Wichtigste Files**: 
+* usr/local/vufind/httpd/themes/linkedswissbib/templates/RecordDriver/SolrDefault/core.phtml
+
+## Sidebar
+**Link/Beispiel**: http://linked.swissbib.ch/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/45e9b5af-bc45-36c2-9973-34e18efb6627&type=AuthorForId 
+
+**Neuheitsgrad**: Element von swissbib classic übernommen, Inhalt ersetzt
+
+**Neue Elemente**: Inhalte der Sidebar auf den Seiten Detailseiten AutorInnen und Themen durch FAQs ersetzt
+
+**Idee**: Platzhalter, da keine Filter für diese neuen Seiten existieren; mehr Infos zu zum Portal und seinen Inhalten.
+
+**Daten**: Die Inhalte der FAQ sind hard codiert.
+
+**Wichtigste Files**:
+* /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/sidebar.phtml
