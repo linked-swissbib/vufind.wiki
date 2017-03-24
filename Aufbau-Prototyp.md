@@ -82,6 +82,7 @@ Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 **Wichtigste Files**:
 * /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/RecordDriver/ElasticSearchRDF.php
 * /usr/local/vufind/httpd/themes/linkedswissbib/js/detailspages.js
+
 Trefferliste (aus Elasticsearch):
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/resultsdetails.phtml
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/hitlistcontrol.phtml
@@ -110,6 +111,7 @@ Module (unterhalb der Trefferliste):
 
 **Wichtigste Files**:
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/sd_moduleListWorksWithNarrowerSubjects.phtml
+
 Module (unterhalb der Trefferliste): 
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/dp_carousel.phtml
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/elasticsearch/subjectdetails.phtml
