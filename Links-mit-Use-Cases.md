@@ -1,3 +1,7 @@
+# **!!! Diese Seite enthält gegebenfalls veraltete Angaben! !!!**
+
+Die aktuellen Use Cases bzw. Seiten und Elemente sind im Abschnitt "[Aufbau Prototyp](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp)" aufgeführt.
+
 # Startseite
 
 - http://localhost/sbrd
