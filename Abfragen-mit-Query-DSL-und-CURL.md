@@ -1,3 +1,5 @@
+# **!!! Diese Seite wurde als Hilfsseite während der Entwicklung erstellt und enthält gegebenfalls veraltete Angaben! !!!**
+
 # Abfragen mit Query DSL
 
 ## Begriffe
