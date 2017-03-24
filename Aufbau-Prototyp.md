@@ -12,7 +12,7 @@ Der jetzige Prototyp konzentriert sich auf die neuen Funktionen und beinhaltet g
     * [Trefferseite AutorInnen](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#trefferseite-autorinnen) (Personenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#sidebar)
 * [Volltitelanzeige](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#volltitelanzeige-instanzseiten) (Instanzseite)
 
-Die Seiten und Elemente sind im Folgenden kurz beschrieben.
+Hintergründe zur Entstehung sind in [diesem Blogbeitrag](http://swissbib.blogspot.ch/2016/05/swissbib-data-goes-linked-teil-3.html) berschrieben. Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 
 ## Startseite
 **Link/Beispiel**: http://linked.swissbib.ch/
