@@ -41,7 +41,7 @@ Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 
 **Idee**: Verschiedene Trefferseiten zu den verschiedenen Datentypen (Bibliographic Resources, AutorInnen)
 
-**Daten**: Trefferliste „Bücher & Co.“: Solr (PHP); Trefferliste AutorInnen: Elasticsearch (PHP)
+**Daten**: siehe Trefferliste und Autocomplete
 
 **Wichtigste Files**:
 * /usr/local/vufind/httpd/local/config/vufind/config.ini
@@ -56,7 +56,7 @@ Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 
 **Idee**: Vorschläge bzw. automatische Vervollständigung des Suchterms sollen die Suche vereinfachen. Die Vorschläge sind nach Datentyp geclustert/getrennt (Bücher & Co., AutorInnen, Themen). Die vorgeschlagenen Elemente führen jeweils direkt zur jeweiligen Detailseite („Bücher & Co.“ zur Volltitelanzeige, „AutorInnen“ zur Detailseite AutorInnen, „Themen“ zur Detailseite „Themen“. Im Autocomplete kann auch nach Synonymen bzw. Namenvarianten von AutorInnen und Themen gesucht werden, welche neu dank angereicherter Daten vorhanden sind.
 
-**Daten**: Multisearch kommt zum Einsatz, Twitter typeahead kommt zum Einsatz; Angaben zu AutorInnen und Themen: Elasticsearch (Javascript/AJAX); die Angaben zu „Bücher & Co.“: Solr (PHP)
+**Daten**: Multisearch kommt zum Einsatz, Twitter typeahead kommt zum Einsatz; Angaben zu AutorInnen und Themen: Elasticsearch (Javascript/AJAX); die Angaben zu „Bücher & Co.“: Solr (Javascript/AJAX)
 
 **Wichtigste Files**:
 * /usr/local/vufind/httpd/themes/linkedswissbib/js/linkedswissbib/common.js
@@ -128,7 +128,7 @@ Module (unterhalb der Trefferliste):
 
 **Idee**: liefert Kurzform der Detailseite, schnelle Zusatzangaben zu Autor oder Thema ohne die Seite wechseln zu müssen. Erscheint jeweils neben einem Link zur jeweiligen Detailseite.
 
-**Daten**: Aus Elasticsearch via Javascript/AJAX; Multisearch wird eingesetzt.
+**Daten**: Elasticsearch (Javascript/AJAX)
 
 **Bemerkung**: Erscheint auf Klick auf Icon, Mousover wurde verworfen, da der Katalog auf auch Touchgeräten bedienbar sein soll. In den Knowledge Cards selbst werden nur Links zu den Detailseiten angezeigt, keine Knowledge Cards (bzw. das Icon).
 
@@ -154,7 +154,7 @@ Module (unterhalb der Trefferliste):
 
 **Idee**: Verlinkung zu Detailangaben (Verlinkung zu Detailseiten) sowie schnelle Zusatzinformation (Knowledge Card) zu AutorInnen
 
-**Daten**: Von Elasticsearch via Javascript/AJAX, Multisearch kommt zum Einsatz
+**Daten**: Solr (PHP); zusätzliche Angaben zum Autor: Elasticsearch (Javascript/AJAX)
 
 Bemerkung: Auf den Detailseiten ist eine Trefferliste vorhanden, welche aus Daten aus Elasticsearch (und nicht Solr) generiert wird.
 
@@ -170,7 +170,7 @@ Bemerkung: Auf den Detailseiten ist eine Trefferliste vorhanden, welche aus Date
 
 **Idee**: Es soll analog der Trefferliste für Medien auch eine Auflistung von AutorInnen bzw. deren Detailseiten geben. Via Knowledge Card soll auch eine Kurzinformation möglich sein. 
 
-**Daten**: Von Elasticsearch via PHP, Multisearch kommt zum Einsatz
+**Daten**: Elasticsearch (PHP)
 
 **Wichtigste Files**:
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/RecordDriver/ElasticSearchRDF/result-list.phtml
