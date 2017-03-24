@@ -1,16 +1,16 @@
 # Benutzeroberfläche (GUI)
 Der jetzige Prototyp konzentriert sich auf die neuen Funktionen und beinhaltet gewisse erweiterte Funktionen (Merkliste, Sprachversionierung u.a.) nicht bzw. sind diese auf der Oberfläche ausgeblendet (hidden). Der Prototyp besteht momentan (Stand April 2017) aus folgenden **Seiten**: 
-* [Startseite](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#startseite) inkl. [Suchschlitz mit Tabs](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#suchschlitz-mit-tabs) und [Autocomplete](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#autocomplete) (Suchschlitz mit Autocomplete in jedem Seitenbanner vorhanden)
-* [Detailseiten](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#detailseiten-detailseite-autorinnen-personenseite--detailseite-thema-themenseite) (zusätzliche Angaben zu AutorInnen oder Thema):
-    * [Detailseite Autor (Personenseite)](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#detailseite-autorinnen-personenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#sidebar)
-    * [Detailseite Thema (Themenseiten)](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#detailseite-thema-themenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#sidebar)
+* [Startseite](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#startseite) inkl. [Suchschlitz mit Tabs](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#suchschlitz-mit-tabs) und [Autocomplete](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#autocomplete) (Suchschlitz mit Autocomplete in jedem Seitenbanner vorhanden)
+* [Detailseiten](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#detailseiten-detailseite-autorinnen-personenseite--detailseite-thema-themenseite) (zusätzliche Angaben zu AutorInnen oder Thema):
+    * [Detailseite Autor (Personenseite)](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#detailseite-autorinnen-personenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#sidebar)
+    * [Detailseite Thema (Themenseiten)](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#detailseite-thema-themenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#sidebar)
 * Trefferseiten:
-    * [Trefferseite Bücher & Co.](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#trefferseite-b%C3%BCcher--co) (Bibliographic Resources)
-    * [Trefferseite AutorInnen](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#trefferseite-autorinnen) (Personenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#sidebar)
-* [Knowledge Cards](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#knowledge-cards-knowledge-card-autorinnen--knowledge-card-thema) (via Symbol auf diversen Seiten aufrufbar, liefert Kurzform der Detailseite):
+    * [Trefferseite Bücher & Co.](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#trefferseite-b%C3%BCcher--co) (Bibliographic Resources)
+    * [Trefferseite AutorInnen](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#trefferseite-autorinnen) (Personenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#sidebar)
+* [Knowledge Cards](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#knowledge-cards-knowledge-card-autorinnen--knowledge-card-thema) (via Symbol auf diversen Seiten aufrufbar, liefert Kurzform der Detailseite):
     * Knowledge Card AutorInnen
     * Knowledge Card Thema
-* [Volltitelanzeige](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/_edit#volltitelanzeige-instanzseiten) (Instanzseite)
+* [Volltitelanzeige](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#volltitelanzeige-instanzseiten) (Instanzseite)
 
 ## Startseite
 **Link/Beispiel**: http://linked.swissbib.ch/
