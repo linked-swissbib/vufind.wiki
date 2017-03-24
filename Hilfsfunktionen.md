@@ -1,4 +1,4 @@
-# Multisearch
+# Multisearch (Elasticsearch)
 [Multisearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.3/search-multi-search.html) wurde implementiert, welche es erlaubt, mit einer einzigen Abfrage in mehreren "Datentypen" (also z.B. Werk und Person und Thema) nach dem gleichen Suchparameter (z.B. einer ID) zu suchen. So können zum Beispiel im Falle der Autorenseite anhand der Autoren-ID auch verknüpfte Daten abgerufen werden (z.B. Bild, Lebensdaten, Kurzbiografie).
 
 **Wichtigste Files**
