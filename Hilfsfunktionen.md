@@ -9,6 +9,8 @@ Für die Autocomplete-Funktion wird  die [Bibliothek typeahead.js von Twitter](h
 
 **Wichtigste Files**
 * /usr/local/vufind/httpd/themes/linkedswissbib/js/linkedswissbib/typeahead.js
+* /usr/local/vufind/httpd/themes/linkedswissbib/js/jquery-ui.noautocomplete.js (angepasste jquery-ui Version ohne autocomplete wegen Konflikte zwischen twitter autocomplete und jquery-ui autocomplete)
+* /usr/local/vufind/httpd/module/LinkedSwissbib/config/module.config.php
 
 # AJAX
 Ein AJAX-Controller wurde in linked.swissbib integriert, welcher es ermöglicht, Daten ohne einen kompletten Page Reload nachzuladen. Anwendung findet dieser beispielsweise in der Knowledge Card.
@@ -16,6 +18,7 @@ Ein AJAX-Controller wurde in linked.swissbib integriert, welcher es ermöglicht,
 **Wichtige Files**
 * /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/Controller/AjaxController.php
 * /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/Backend/Elasticsearch/ESQueryBuilder.php
+* /usr/local/vufind/httpd/themes/linkedswissbib/js/authordetails.js (Javascript Code ersetzt die URI durch ein Literal (Namen))
 
 ## Ajax für Autocomplete
 **Bibliographic Resources (Solr)**
@@ -25,6 +28,7 @@ Ein AJAX-Controller wurde in linked.swissbib integriert, welcher es ermöglicht,
 * Beispiel: http://193.5.58.96/sbrd/AJAX/JSON?q=theme&method=getACSuggestions&searcher=Elasticsearch
 
 ## AJAX für Refinement
+
 **Infos über einen Autor und seine Werke = getAuthor (deprecated)**
 * Beispiel: Keine
 
