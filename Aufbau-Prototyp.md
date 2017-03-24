@@ -1,5 +1,5 @@
 # Benutzeroberfläche (GUI)
-Der jetzige Prototyp konzentriert sich auf die neuen Funktionen und beinhaltet gewisse erweiterte Funktionen (Merkliste, Sprachversionierung u.a.) nicht bzw. sind diese auf der Oberfläche ausgeblendet (hidden). Der Prototyp besteht momentan (Stand April 2017) aus folgenden **Seiten**: 
+Der jetzige Prototyp konzentriert sich auf die neuen Funktionen und beinhaltet gewisse erweiterte Funktionen (Merkliste, Sprachversionierung u.a.) nicht bzw. sind diese auf der Oberfläche ausgeblendet (hidden). Der Prototyp besteht momentan (Stand April 2017) aus folgenden **Seiten bzw. Elemente**: 
 * [Startseite](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#startseite) inkl. [Suchschlitz mit Tabs](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#suchschlitz-mit-tabs) und [Autocomplete](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#autocomplete) (Suchschlitz mit Autocomplete in jedem Seitenbanner vorhanden)
 * [Detailseiten](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#detailseiten-detailseite-autorinnen-personenseite--detailseite-thema-themenseite) (zusätzliche Angaben zu AutorInnen oder Thema):
     * [Detailseite Autor (Personenseite)](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#detailseite-autorinnen-personenseiten) inkl. FAQ in [Sidebar](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#sidebar)
@@ -11,6 +11,8 @@ Der jetzige Prototyp konzentriert sich auf die neuen Funktionen und beinhaltet g
     * Knowledge Card AutorInnen
     * Knowledge Card Thema
 * [Volltitelanzeige](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp/#volltitelanzeige-instanzseiten) (Instanzseite)
+
+Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 
 ## Startseite
 **Link/Beispiel**: http://linked.swissbib.ch/
