@@ -45,7 +45,6 @@ Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 
 **Wichtigste Files**:
 * /usr/local/vufind/httpd/local/config/vufind/config.ini
-* /usr/local/vufind/httpd/local/config/vufind/searchspecsES.yaml
 
 ## Autocomplete
 **Link/Beispiel**: http://linked.swissbib.ch/ (erreichbar via Suchschlitz, auf jeder Seite vorhanden)
@@ -62,7 +61,7 @@ Die Seiten und Elemente sind im Folgenden kurz beschrieben.
 * /usr/local/vufind/httpd/themes/linkedswissbib/js/linkedswissbib/common.js
 * /usr/local/vufind/httpd/themes/linkedswissbib/templates/search/searchbox.phtml
 * /usr/local/vufind/httpd/local/config/vufind/searchspecsES.yaml
-
+* /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/Backend/Elasticsearch/ESQueryBuilder.php
 
 ## Detailseiten: Detailseite AutorInnen (Personenseite) & Detailseite Thema (Themenseite)
 
