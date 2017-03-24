@@ -1,11 +1,11 @@
 # Multisearch
-Multisearch wurde implementiert, welche es erlaubt, mit einer einzigen Abfrage in mehreren "Datentypen" (also z.B. Werk und Person und Thema) nach dem gleichen Suchparameter (z.B. einer ID) zu suchen. So können zum Beispiel im Falle der Autorenseite anhand der Autoren-ID auch verknüpfte Daten abgerufen werden (z.B. Bild, Lebensdaten, Kurzbiografie).
+[Multisearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.3/search-multi-search.html) wurde implementiert, welche es erlaubt, mit einer einzigen Abfrage in mehreren "Datentypen" (also z.B. Werk und Person und Thema) nach dem gleichen Suchparameter (z.B. einer ID) zu suchen. So können zum Beispiel im Falle der Autorenseite anhand der Autoren-ID auch verknüpfte Daten abgerufen werden (z.B. Bild, Lebensdaten, Kurzbiografie).
 
 **Wichtigste Files**
 * /usr/local/vufind/httpd/module/LinkedSwissbib/src/LinkedSwissbib/Backend/Elasticsearch/DSLBuilder/Query/MultisearchQuery.php 
 
 # Twitter typeahead (Autocomplete)
-Für die Autocomplete-Funktion wird  die Bibliothek typeahead.js von Twitter verwendet.
+Für die Autocomplete-Funktion wird  die [Bibliothek typeahead.js von Twitter](https://twitter.github.io/typeahead.js/) verwendet.
 
 **Wichtigste Files**
 * /usr/local/vufind/httpd/themes/linkedswissbib/js/linkedswissbib/typeahead.js
