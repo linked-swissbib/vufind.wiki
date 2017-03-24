@@ -1,6 +1,6 @@
 # **!!! Diese Seite wurde als Hilfsseite während der Entwicklung erstellt und enthält gegebenfalls veraltete Angaben! !!!**
 
-Die aktuellen Use Cases bzw. Seiten und Elemente sind im Abschnitt "[Aufbau Prototyp](https://github.com/linked-swissbib/vufind/wiki/Aufbau-Prototyp)" aufgeführt.
+Die aktuellen Use Cases bzw. Seiten und Elemente sind im Abschnitt "[Aufbau Prototyp](https://github.com/linked-swissbib/vufind/wiki/1_Aufbau-Prototyp)" aufgeführt.
 
 # Startseite
 
